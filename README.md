@@ -1,6 +1,6 @@
 # Easiest QR Code Generator
 
-The absolute easiest way to turn **ANY** link or text into a high-quality QR code using Python. This project is lightweight, simple to use, and runs perfectly inside Jupyter Notebooks, Google Colab, or standard Python scripts.
+The absolute easiest way to turn **ANY** link or text into a high-quality QR code using Python. This project is lightweight, simple to use, and runs perfectly inside Jupyter Notebooks, Google Colab, or standard Python scripts. Literally just takes 5 minutes or less to code, run and understand!
 
 ---
 
